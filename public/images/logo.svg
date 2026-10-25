@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111D32"/>
+      <stop offset="1" stop-color="#060A12"/>
+    </linearGradient>
+
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".48" stop-color="#DCE6F2"/>
+      <stop offset="1" stop-color="#8396B0"/>
+    </linearGradient>
+
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7DF9FF"/>
+      <stop offset=".5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7DD3FC" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#64748B" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Premium midnight canvas -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- Restrained outer border -->
+  <rect x="18" y="18" width="476" height="476" rx="98"
+        fill="none" stroke="url(#edge)" stroke-width="2"/>
+
+  <!-- S: custom geometric silhouette -->
+  <path d="M252 139
+           C231 119 205 109 176 109
+           C124 109 92 139 92 183
+           C92 223 120 245 173 260
+           L203 268
+           C225 275 235 285 235 301
+           C235 320 219 332 192 332
+           C163 332 139 319 119 300
+           L88 333
+           C116 360 151 375 193 375
+           C245 375 278 346 278 302
+           C278 263 252 241 199 227
+           L171 219
+           C148 213 134 203 134 184
+           C134 165 150 152 176 152
+           C199 152 218 161 237 178 Z"
+        fill="url(#silver)"/>
+
+  <!-- B: clean, confident, custom letterform -->
+  <path d="M250 161
+           H323
+           C370 161 397 183 397 220
+           C397 243 385 260 365 270
+           C390 279 405 299 405 327
+           C405 366 376 389 329 389
+           H250 Z
+
+           M293 197
+           V252
+           H319
+           C342 252 354 243 354 224
+           C354 206 342 197 320 197 Z
+
+           M293 286
+           V352
+           H325
+           C349 352 362 340 362 319
+           C362 298 349 286 325 286 Z"
+        fill="url(#blue)" fill-rule="evenodd"/>
+
+  <!-- Small precision detail -->
+  <path d="M154 413 H358"
+        fill="none" stroke="#314158" stroke-width="3"
+        stroke-linecap="round"/>
+
+  <path d="M154 413 H233"
+        fill="none" stroke="url(#blue)" stroke-width="4"
+        stroke-linecap="round"/>
+
+  <circle cx="245" cy="413" r="4" fill="#7DF9FF"/>
+</svg>
